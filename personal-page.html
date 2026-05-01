@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title> my personal page</title>
+</head>
+<body>
+
+    <header>
+        <hgroup>
+            <h1> Welcome to My Personal Page </h1>
+            <h2>Student at Hilcoe | Book Lover | Future Web Developer</h2>
+        </hgroup>
+        <nav>
+            <a href="#about">About Me</a> | 
+            <a href="#reading">Reading Corner</a> | 
+            <a href="#schedule">My Schedule</a> | 
+            <a href="#media">Media & Fun</a> | 
+            <a href="#contact">Contact Me</a>
+        </nav>
+        <hr />
+    </header>
+
+
+    <main>
+       
+        <article id="about">
+            <header>
+                <h2> About Me</h2>
+            </header>
+            <p>Hello! My name is <strong>Abigiya</strong> (that's me on this page). I am currently studying softwere at <dfn>Hilcoe School of Computer Science</dfn>. I have a huge passion for <em>reading novels</em>, <strong>exploring new technologies</strong>, and building simple web pages.</p>
+            <p>Originally, I'm from debreziet, and I speak Amharic, English, and a little bit of tigregna. I believe that <q>reading is the best medicine </q>. Outside of class, I love playing keyboard, listening t0 music, and sketching.</p>
+            <blockquote cite="https://www.goodreads.com/quotes">
+                “A reader lives a thousand lives before he dies. The man who never reads lives only one.” George R.R. Martin
+            </blockquote>
+            <p><mark>Fun fact:</mark> I can finish a 300-page book in one days if it's a thriller! </p>
+        </article>
+
+        <aside>
+            <h3>📌 Quick Info</h3>
+            <ul>
+                <li><strong>Program:</strong> Web Design & Development</li>
+                <li><strong>Year:</strong> 2nd Year</li>
+                <li><strong>Favorite Subject:</strong> HTML </li>
+                <li><strong>Motto:</strong> <em>Never stop learning</em></li>
+            </ul>
+        </aside>
+
+        <hr />
+
+       
+        <section id="reading">
+            <h2> My Reading Corner</h2>
+            <p>I love reading books in different genres. Here is my <strong>current reading progress</strong> and some of my all-time favorites:</p>
+            
+            <h3> Progress on current book: <cite>"Atomic Habits" by James Clear</cite></h3>
+            <!-- meter element: static value -->
+            <label>Reading progress (static meter):</label>
+            <meter value="0.65" min="0" max="1" low="0.25" high="0.75" optimum="0.8">65% read</meter>
+            <p><strong>65% completed</strong > I'm at the part about habit stacking!</p>
+            
+          
+            <label>Daily reading goal (this week):</label>
+            <progress value="70" max="100">70%</progress>
+            <p>Goal: reading 300 page currently <b> 70 pages done</b>.</p>
+            
+            <h3> Top 3 Favorite Books (ordered list)</h3>
+            <ol type="I">
+                <li> the silent patient</li>
+                <li> the house maid</li>
+                <li>the last letter</li>
+                <li> never lie </li>
+                <li> t</li>
+            </ol>
+            
+            <details>
+                <summary>📖 Click to see what I am reading next</summary>
+                <p>Next on my list: <b><u>"the inmate"</u></b> by freida it is a nice triller book. </p>
+                <figure>
+                    <img src="https://via.placeholder.com/150x200?text=Book+Cover" alt="placeholder book cover" width="100" height="133" />
+                    <figcaption>Imaginary cover for next read </figcaption>
+                </figure>
+            </details>
+        </section>
+
+        <hr />
+
+        
+        <section id="schedule">
+            <h2> My Weekly Schedule at Hilcoe</h2>
+            <table>
+                <caption style="caption-side: bottom">* Office hours available upon request</caption>
+                <colgroup>
+                    <col span="1" style="background-color: #f0f0f0;" />
+                    <col span="2" style="background-color: #fef9e6;" />
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>Time / Day</th>
+                        <th>Monday & Wednesday</th>
+                        <th>Tuesday & Thursday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><b>9:00 - 11:00</b></td>
+                        <td>HTML & CSS Theory</td>
+                        <td>JavaScript Basics</td>
+                    </tr>
+                    <tr>
+                        <td><b>11:15 - 1:00</b></td>
+                        <td>Lab: Web Design</td>
+                        <td>Study Group (Library)</td>
+                    </tr>
+                    <tr>
+                        <td><b>2:00 - 4:00</b></td>
+                        <td colspan="2" style="text-align: center;">📖 Personal Reading Time & Project Work</td>
+                    </tr>
+                    <tr>
+                        <td><b>Evening</b></td>
+                        <td rowspan="2">Review and coding practice</td>
+                        <td>Watch tech tutorials</td>
+                    </tr>
+                    <tr>
+                        <td><b>Weekend</b></td>
+                        <td>Free reading + long walks</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3"><i>Schedule may change during exam weeks</i></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <hr />
+
+      
+        <section id="media">
+            <h2>🎧 Multimedia & Interactive Stuff</h2>
+            <p>Sometimes I listen to ambient sounds while reading. Click play below (just a sample audio):</p>
+            <!-- Audio example (multiple sources) -->
+            <audio controls loop>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            
+            <h3>Short Inspirational Clip (HTML5 video)</h3>
+            <video width="320" height="240" controls poster="https://via.placeholder.com/320x240?text=Video+Preview">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            
+            <h3>📌 Image Map: Explore my reading desk</h3>
+            <img src="https://via.placeholder.com/400x250?text=Desk+with+books+and+laptop" alt="My imaginary reading desk" usemap="#deskmap" width="400" height="250" />
+            <map name="deskmap">
+                <area shape="rect" coords="10,10,120,80" alt="Book pile" title="📚 My favorite books" href="#reading">
+                <area shape="circle" coords="300,150,40" alt="Coffee mug" title="☕ Coffee is essential" href="#">
+                <area shape="poly" coords="180,100,220,90,250,130,190,140" alt="Laptop" title="Coding area">
+            </map>
+            <p><em>Hover over the regions: books, coffee, laptop!</em></p>
+            
+            <!-- iframe: displaying a sample external page (simple html) -->
+            <h3> A glimpse of my favorite book quote site (iframe)</h3>
+            <iframe src="https://example.com" width="100%" height="200" title="Book quote example" style="border:1px solid black;">
+                <p>Your browser does not support iframes.</p>
+            </iframe>
+            
+        
+            <details>
+                <summary> Bonus: My favorite tech stack (click me)</summary>
+                <p>HTML5, , c++, and soon javascript! I also enjoy learning about <abbr title="Artificial Intelligence">AI</abbr> </p>
+
+            </details>
+        </section>
+
+        <hr />
+
+        <section id="contact">
+            <h2> Contact Me (Just for fun )</h2>
+            <form action="#" method="get" novalidate>
+                <fieldset>
+                    <legend> Send me a message</legend>
+                    
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g. Alex Tadesse" autofocus required /><br /><br />
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="alex@hilcoe.com" required /><br /><br />
+                    
+                    <label for="birthweek">Your birthday (just for celebration):</label>
+                    <input type="date" id="birthweek" name="birthweek" /><br /><br />
+                    
+                    <label for="favcolor">Favorite color:</label>
+                    <input type="color" id="favcolor" name="favcolor" value="#3366cc" /><br /><br />
+                    
+                    <label for="rating">Rate my page (1 to 10):</label>
+                    <input type="number" id="rating" name="rating" min="1" max="10" step="1" value="10" /><br /><br />
+                    
+                    <label for="range">Enthusiasm for reading:</label>
+                    <input type="range" id="range" name="enthusiasm" min="0" max="100" value="95" step="5" />
+                    <span>0% --> 100%</span><br /><br />
+                    
+                    <label for="searchsite">Search my site:</label>
+                    <input type="search" id="searchsite" name="search" placeholder="search..." /><br /><br />
+                    
+                    <label for="website">My blog URL (optional):</label>
+                    <input type="url" id="website" name="website" placeholder="https://myblog.example" /><br /><br />
+                    
+                    <label>Favorite genres (checkboxes):</label>
+                    <input type="checkbox" name="genre" value="fantasy" checked /> Fantasy
+                    <input type="checkbox" name="genre" value="sci-fi" /> Sci-Fi
+                    <input type="checkbox" name="genre" value="mystery" /> Mystery
+                    <input type="checkbox" name="genre" value="nonfiction" /> Non-fiction<br /><br />
+                    
+                    <label>Prefer reading format (radio):</label>
+                    <input type="radio" name="format" value="physical" checked /> Physical Book
+                    <input type="radio" name="format" value="ebook" /> E-book
+                    <input type="radio" name="format" value="audiobook" /> Audiobook<br /><br />
+                    
+                    <label for="country">Where are you from?</label>
+                    <select id="country" name="country" size="1">
+                        <option value="ethiopia">Ethiopia</option>
+                        <option value="kenya">Kenya</option>
+                        <option value="usa">USA</option>
+                        <option value="uk">UK</option>
+                    </select><br /><br />
+                    
+                    <label for="booksuggest"> Recommend a book for me:</label>
+                    <input list="booklist" id="booksuggest" name="book_suggestion" placeholder="Start typing..." />
+                    <select id="booklist">
+                        <option value="never lie">
+                        <option value="the inmate">
+                        <option value="the 48 laws of power">
+                        <option value="The Alchemist">
+                        <option value="unlimted memory">
+                        </select><br /><br />
+                    
+                    <label for="comments">Comments or questions:</label>
+                    <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write something nice..."></textarea><br /><br />
+                    
+                  
+                    <input type="hidden" name="user_referrer" value="Project" />
+                    
+                    <label tabindex="1">Tab index demo: press TAB to jump between fields.</label><br />
+                    
+                    <input type="submit" value="Send Message " />
+                    <input type="reset" value="Clear Form" />
+                    <input type="button" value="Click me (no action)" onclick="alert('Hello from HTML button! Hope you like the page.')" />
+                    <input type="image" src="https://via.placeholder.com/100x30?text=Custom+Submit" alt="image button" style="width:100px;" />
+                </fieldset>
+            </form>
+       
+            
+        </section>
+    </main>
+
+  
+    <footer>
+        <hr />
+        <p>© 2026 Built by a passionate Hilcoe student | 💻   pure HTML | 📧 abigiayaw@hilcoestudent.com</p>
+        <address>Addis Ababa, Ethiopia  | Campus: Hilcoe School of softwere engineer</address>
+    
+        <pre>      Keep reading, keep coding!  😉 </pre>
+    </footer>
+
+</body>
+</html>
